@@ -1,0 +1,4 @@
+== illumina ==
+aligned (M) bases 48406161; insertions 48; deletions 298; mismatches (NM-I-D) 231594
+== nanopore ==
+aligned (M) bases 47803432; insertions 520219; deletions 827037; mismatches (NM-I-D) 796278

@@ -1,0 +1,15 @@
+ 116 578 kb mapq30+
+   2 4159 kb mapq30+
+   1 907 kb mapq30+
+   1 610 kb mapq30+
+   1 552 kb mapq30+
+   1 462 kb mapq30+
+   1 4615 kb mapq30+
+   1 4456 kb mapq30+
+   1 4412 kb mapq30+
+   1 4400 kb mapq30+
+   1 4341 kb mapq30+
+   1 4313 kb mapq30+
+   1 4249 kb mapq30+
+   1 4199 kb mapq30+
+   1 414 kb mapq30+

@@ -1,0 +1,32 @@
+# Raw data and references (rebuilt by scripts/01_download.sh)
+data/illumina/
+data/nanopore/
+data/reference/
+*.fq.gz
+*.fastq.gz
+*.fasta
+*.fa
+
+# Alignments and indexes (rebuilt by scripts/04_map.sh)
+*.sam
+*.bam
+*.bai
+
+# Large or regenerable QC output
+results/fastqc/
+results/fastqc_trimmed/
+results/nanoplot/
+results/multiqc/multiqc_data/
+
+# Intermediate read-ID lists (the overlap count is in results/mapping/overlap.txt)
+results/mapping/chrom_cluster_ids.txt
+results/mapping/plasmid_window_ids.txt
+
+# Personal working notes
+notes.md
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+.Rhistory

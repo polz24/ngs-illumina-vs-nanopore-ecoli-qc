@@ -1,0 +1,10 @@
+== illumina ==
+SN	reads mapped:	487752
+SN	bases mapped (cigar):	48406209	# more accurate
+SN	mismatches:	231940	# from NM fields
+SN	error rate:	4.791534e-03	# mismatches / bases mapped (cigar)
+== nanopore ==
+SN	reads mapped:	2820
+SN	bases mapped (cigar):	48323651	# more accurate
+SN	mismatches:	2143534	# from NM fields
+SN	error rate:	4.435787e-02	# mismatches / bases mapped (cigar)

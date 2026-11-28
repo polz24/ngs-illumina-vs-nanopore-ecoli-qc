@@ -1,0 +1,2 @@
+genome mean depth 10.5748
+region 578107-580627 mean depth 157.912
